@@ -1,0 +1,6 @@
+{
+  "name": "TurboBrowser",
+  "description": "Fast cross-platform web hub and installable PWA for PC and mobile with speed dials, account spaces, exam photo & signature studio, notes, calculator, and media player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
